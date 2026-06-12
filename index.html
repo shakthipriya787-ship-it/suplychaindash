@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly Supply Chain</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="#home" class="logo">
+                <img src="./assets/stackly logo.webp" alt="Stackly Logo">
+            </a>
+            <ul>
+                <li><a href="404.html">Home</a></li>
+                <li><a href="404.html">About</a></li>
+                <li><a href="404.html">Services</a></li>
+                <li><a href="404.html">Blog</a></li>
+                <li><a href="404.html">Contact</a></li>
+                 <li><a href="login.html" class="nav-login">Login</a></li>
+                  <li><a href="signup.html" class="nav-login">signup</a></li>
+                
+            </ul>
+            <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+
+        <div class="hero" id="home">
+            <div class="hero-content">
+                <span class="hero-badge"> Next-Gen Logistics Platform</span>
+                <h1>Smart Supply Chain Solutions</h1>
+                <p>Transform your logistics operations with intelligent supply chain management, real-time tracking, and data-driven decision making.</p>
+                <div class="hero-buttons">
+                   
+                    <a href="404.html" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ── ABOUT SECTION ── -->
+    <section class="about-section" id="about">
+        <div class="about-container">
+            <div class="about-image-wrap">
+                <img src="./assets/m38p12-supply-chain-manager.webp" alt="About Stackly">
+                <div class="about-badge-box">
+                    <h3>10+</h3>
+                    <p>Years of Excellence</p>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-tag">About Us</span>
+                <h2>Redefining Supply Chain Management</h2>
+                <p>Stackly is a technology-first logistics company built to simplify the complexity of global supply chains. We bring together AI, automation, and real-time data to help businesses move smarter, faster, and more efficiently.</p>
+                <ul class="about-list">
+                    <li>✅ End-to-end supply chain visibility</li>
+                    <li>✅ AI-powered demand forecasting</li>
+                    <li>✅ Seamless multi-modal logistics</li>
+                    <li>✅ 24/7 dedicated support team</li>
+                </ul>
+                <a href="404.html" class="btn">Discover Our Story</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── SERVICES ── -->
+    <section class="features" id="services">
+        <span class="section-tag">What We Do</span>
+        <h2>Our Services</h2>
+        <br>
+        <p class="section-sub">Comprehensive logistics solutions designed to scale with your business</p>
+        <div class="cards">
+            <div class="card">
+                <div class="card-img-wrap">
+                    <img src="./assets/9.webp" alt="Warehouse Management">
+                </div>
+                <h3>Warehouse Management</h3>
+                <p>Optimize storage, inventory flow, and order fulfilment with smart warehouse systems.</p>
+                <a href="404.html">Read More →</a>
+            </div>
+            <div class="card">
+                <div class="card-img-wrap">
+                    <img src="./assets/Logistics-and-Supply-Chain-Management.webp" alt="Transportation">
+                </div>
+                <h3>Transportation</h3>
+                <p>Fast, reliable, and cost-efficient logistics solutions connecting every corner of the world.</p>
+                <a href="404.html">Read More →</a>
+            </div>
+            <div class="card">
+                <div class="card-img-wrap">
+                    <img src="./assets/integrated-scm.webp" alt="Inventory Tracking">
+                </div>
+                <h3>Inventory Tracking</h3>
+                <p>Real-time visibility across your entire supply chain with live dashboards and alerts.</p>
+                <a href="404.html">Read More →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── WHY CHOOSE US ── -->
+    <section class="why-us">
+        <h2>Why Choose Stackly?</h2>
+        <div class="why-container">
+            <div class="why-box">
+                <span class="why-icon"></span>
+                <h3>Fast Delivery</h3>
+                <p>Reduce transportation delays with our smart logistics network.</p>
+            </div>
+            <div class="why-box">
+                <span class="why-icon"></span>
+                <h3>Real-Time Analytics</h3>
+                <p>Track shipments and inventory with live dashboards.</p>
+            </div>
+            <div class="why-box">
+                <span class="why-icon"></span>
+                <h3>Global Reach</h3>
+                <p>Connect suppliers, warehouses and customers worldwide.</p>
+            </div>
+            <div class="why-box">
+                <span class="why-icon"></span>
+                <h3>Secure Operations</h3>
+                <p>Advanced security and monitoring across the supply chain.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── HOW IT WORKS ── -->
+    <section class="process">
+        <span class="section-tag">Our Process</span>
+        <h2>How It Works</h2>
+        <div class="process-container">
+            <div class="step">
+                <span>01</span>
+                <h3>Procurement</h3>
+                <p>Source products from trusted global suppliers with verified quality standards.</p>
+            </div>
+            <div class="step">
+                <span>02</span>
+                <h3>Warehousing</h3>
+                <p>Store inventory in strategically located smart warehouses.</p>
+            </div>
+            <div class="step">
+                <span>03</span>
+                <h3>Transportation</h3>
+                <p>Move goods quickly and safely using the optimal route.</p>
+            </div>
+            <div class="step">
+                <span>04</span>
+                <h3>Delivery</h3>
+                <p>Deliver products to customers on time, every time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── NETWORK ── -->
+    <section class="network">
+        <div class="network-inner">
+            <div class="network-image">
+                <img src="./assets/Supply_Chain_Management.webp" alt="Global Network">
+            </div>
+            <div class="network-content">
+                <span class="section-tag light">Our Network</span>
+                <h2>Global Logistics Network</h2>
+                <p>Our supply chain network spans across multiple countries, connecting manufacturers, suppliers, warehouses, and customers with seamless precision.</p>
+                <div class="network-stats">
+                    <div>
+                        <h3>50+</h3>
+                        <span>Countries</span>
+                    </div>
+                    <div>
+                        <h3>120+</h3>
+                        <span>Warehouses</span>
+                    </div>
+                    <div>
+                        <h3>5000+</h3>
+                        <span>Daily Deliveries</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FLEET ── -->
+    <section class="fleet">
+        <span class="section-tag">Transportation</span>
+        <h2>Modern Transportation Fleet</h2>
+        <div class="fleet-container">
+            <div class="fleet-card">
+                <div class="fleet-img">
+                    <img src="./assets/trans.webp" alt="Road Transport">
+                </div>
+                <span class="fleet-emoji"></span>
+                <h3>Road Transport</h3>
+                <p>Fast and reliable ground logistics solutions for domestic deliveries.</p>
+            </div>
+            <div class="fleet-card">
+                <div class="fleet-img">
+                    <img src="./assets/supply-chain-management-happay.webp" alt="Air Freight">
+                </div>
+                <span class="fleet-emoji"></span>
+                <h3>Air Freight</h3>
+                <p>Quick delivery for urgent, high-priority international shipments.</p>
+            </div>
+            <div class="fleet-card">
+                <div class="fleet-img">
+                    <img src="./assets/supply-chain-manager-coworker.webp" alt="Sea Freight">
+                </div>
+                <span class="fleet-emoji"></span>
+                <h3>Sea Freight</h3>
+                <p>Cost-effective bulk shipping across international waters.</p>
+            </div>
+            <div class="fleet-card">
+                <div class="fleet-img">
+                    <img src="./assets/scmg-web-image-2021.webp" alt="Rail Logistics">
+                </div>
+                <span class="fleet-emoji"></span>
+                <h3>Rail Logistics</h3>
+                <p>Efficient, eco-friendly long-distance transportation solutions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── TECHNOLOGY ── -->
+    <section class="technology" id="innovation">
+        <span class="section-tag">Innovation</span>
+        <h2>Technology Driven Supply Chain</h2>
+        <p class="section-sub">Cutting-edge tech powering every step of your supply chain</p>
+        <div class="tech-grid">
+            <div class="tech-box">
+                
+                <h3>AI Forecasting</h3>
+                <p>Predict future demand accurately, optimize inventory levels, and reduce overstock situations before they happen.</p>
+            </div>
+            <div class="tech-box">
+                
+                <h3>IoT Tracking</h3>
+                <p>Gain end-to-end cargo visibility with real-time temperature, location, and status monitoring sensors.</p>
+            </div>
+            <div class="tech-box">
+                
+                <h3>Cloud Platform</h3>
+                <p>Access your full global supply chain database, operational metrics, and analytics from anywhere, anytime.</p>
+            </div>
+            <div class="tech-box">
+               
+                <h3>Automation</h3>
+                <p>Streamline manual sorting, dispatching, and invoicing to eliminate operational errors and speed up workflows.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── NEW SECTION 1: QUALITY ASSURANCE ── -->
+    <section class="quality-section">
+        <div class="quality-container">
+            <div class="quality-content">
+                <span class="section-tag">Quality First</span>
+                <h2>Uncompromising Quality at Every Step</h2>
+                <p>We maintain the highest standards across our entire supply chain network. From supplier vetting to final delivery, every process is monitored, audited, and optimised for excellence.</p>
+                <div class="quality-points">
+                    <div class="quality-point">
+                        <span></span>
+                        <div>
+                            <h4>ISO Certified Operations</h4>
+                            <p>All facilities meet international quality certifications.</p>
+                        </div>
+                    </div>
+                    <div class="quality-point">
+                        <span></span>
+                        <div>
+                            <h4>Real-Time Auditing</h4>
+                            <p>Continuous monitoring ensures zero compromise on standards.</p>
+                        </div>
+                    </div>
+                    <div class="quality-point">
+                        <span></span>
+                        <div>
+                            <h4>Damage-Free Packaging</h4>
+                            <p>Smart packaging solutions protect goods at every transit point.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="404.html" class="btn">Learn About Quality</a>
+            </div>
+            <div class="quality-image">
+                <img src="./assets/standard-quality-control-concept-m.webp" alt="Quality Control">
+            </div>
+        </div>
+    </section>
+
+    <!-- ── INDUSTRIES ── -->
+    <section class="industries" id="industries">
+        <span class="section-tag">Industries</span>
+        <h2>Industries We Serve</h2>
+        <p class="section-sub">Tailored solutions for diverse sectors across the globe</p>
+        <div class="industry-grid">
+            <div class="industry-card">
+                
+                <h3>Manufacturing</h3>
+                <p>Just-in-time (JIT) delivery systems and raw material logistics to keep production lines moving with zero downtime.</p>
+            </div>
+            <div class="industry-card">
+               
+                <h3>Retail & E-commerce</h3>
+                <p>Omnichannel fulfillment, inventory sync, and rapid last-mile delivery solutions to delight online shoppers.</p>
+            </div>
+            <div class="industry-card">
+                
+                <h3>Healthcare</h3>
+                <p>Temperature-controlled cold chain logistics and secure transport for pharmaceuticals and medical devices.</p>
+            </div>
+            <div class="industry-card">
+                
+                <h3>Food & Beverage</h3>
+                <p>End-to-end refrigerated transport and storage monitoring to ensure absolute freshness and food safety.</p>
+            </div>
+            <div class="industry-card">
+                
+                <h3>Automotive</h3>
+                <p>Efficient supply chain management for parts assembly, transport tracking, and dealer distribution logistics.</p>
+            </div>
+            <div class="industry-card">
+               
+                <h3>Electronics</h3>
+                <p>High-security shipping, anti-static handling, and components supply chain management for tech manufacturers.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── STATS ── -->
+    <section class="stats">
+        <div class="stat">
+            <h2>500+</h2>
+            <p>Clients</p>
+        </div>
+        <div class="stat">
+            <h2>50+</h2>
+            <p>Countries</p>
+        </div>
+        <div class="stat">
+            <h2>99%</h2>
+            <p>Delivery Success</p>
+        </div>
+        <div class="stat">
+            <h2>24/7</h2>
+            <p>Support</p>
+        </div>
+    </section>
+
+    <!-- ── GROWTH ── -->
+    <section class="growth">
+        <div class="growth-content">
+            <div>
+                <span class="section-tag">Innovation</span>
+                <h2>Growing Businesses Through Innovation</h2>
+                <p>We provide technology-driven supply chain solutions that improve efficiency, reduce costs and increase customer satisfaction across the board.</p>
+                <a href="404.html" class="btn">Explore Solutions</a>
+            </div>
+            <img src="./assets/image2-home6.webp" alt="Business Growth">
+        </div>
+    </section>
+
+    <!-- ── NEW SECTION 2: DATA & ANALYTICS ── -->
+    <section class="analytics-section">
+        <div class="analytics-header">
+            <span class="section-tag">Insights</span>
+            <h2>Data-Driven Decision Making</h2>
+            <br>
+            <p class="section-sub">Turn raw supply chain data into powerful business intelligence</p>
+        </div>
+        <div class="analytics-container">
+            <div class="analytics-image">
+                <img src="./assets/system-administrators-monitoring-ai-llm-visualization-data-center-with-server-racks-rows-it.webp" alt="Data Analytics">
+            </div>
+            <div class="analytics-cards">
+                <div class="analytics-card">
+                    <div class="ac-icon"></div>
+                    <h3>Predictive Analytics</h3>
+                    <p>Forecast demand shifts before they happen and stay ahead of market trends.</p>
+                </div>
+                <div class="analytics-card">
+                    <div class="ac-icon"></div>
+                    <h3>Route Intelligence</h3>
+                    <p>AI-optimised routing that cuts delivery time and fuel costs simultaneously.</p>
+                </div>
+                <div class="analytics-card">
+                    <div class="ac-icon"></div>
+                    <h3>Live Dashboards</h3>
+                    <p>Customisable dashboards giving you a real-time pulse on every operation.</p>
+                </div>
+                <div class="analytics-card">
+                    <div class="ac-icon"></div>
+                    <h3>Smart Alerts</h3>
+                    <p>Instant notifications for delays, stock shortages, or compliance issues.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── TESTIMONIALS ── -->
+    <section class="testimonials">
+        <span class="section-tag">Testimonials</span>
+        <h2>What Our Clients Say</h2>
+        <div class="testimonial-container">
+            <div class="testimonial">
+                <div class="testimonial-stars">★★★★★</div>
+                <p>"Stackly transformed our logistics process and improved delivery performance dramatically. A game-changer for our operations."</p>
+                <div class="testimonial-author">
+                    <img src="./assets/leader3.webp" alt="Client">
+                    <div>
+                        <h4>Rajan Mehta</h4>
+                        <span>Logistics Manager, TradeCo</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial">
+                <div class="testimonial-stars">★★★★★</div>
+                <p>"Excellent visibility and inventory tracking across our entire supply chain. We've reduced overstock by 40%."</p>
+                <div class="testimonial-author">
+                    <img src="./assets/c1-img-1.webp" alt="Client">
+                    <div>
+                        <h4>Anita Sharma</h4>
+                        <span>Supply Chain Director, GlobalMart</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial">
+                <div class="testimonial-stars">★★★★★</div>
+                <p>"Reliable, scalable and a highly professional team. Stackly helped us expand to 12 new markets in one year."</p>
+                <div class="testimonial-author">
+                    <img src="./assets/sarah.webp" alt="Client">
+                    <div>
+                        <h4>Sarah Williams</h4>
+                        <span>Operations Head, SwiftRetail</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── TEAM ── -->
+    <section class="team">
+        <span class="section-tag">Leadership</span>
+        <h2>Meet Our Leadership Team</h2>
+        <div class="team-grid">
+            <div class="team-card">
+                <img src="./assets/lm4.webp" alt="John Smith">
+                <h3>John Smith</h3>
+                <p>CEO & Founder</p>
+            </div>
+            <div class="team-card">
+                <img src="./assets/business-woman-with-wavy-long-hair-stands-holding-notebook-hands_921835-6192.webp" alt="Sarah Johnson">
+                <h3>Sarah Johnson</h3>
+                <p>Operations Director</p>
+            </div>
+            <div class="team-card">
+                <img src="./assets/serious-indian-professional-business-man-office-portrait-serious-young-ambitious-indian-businessman-project-leader-dressed-367980912.webp" alt="David Lee">
+                <h3>David Lee</h3>
+                <p>Supply Chain Head</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── NEW SECTION 3: BLOG / INSIGHTS ── -->
+    <section class="news" id="blog">
+        <span class="section-tag">Blog</span>
+        <h2>Latest Industry Insights</h2>
+        <br>
+        <p class="section-sub">Stay ahead with expert knowledge and supply chain trends</p>
+        <div class="news-container">
+            <div class="news-card">
+                <div class="news-img-wrap">
+                    <img src="./assets/person-working-html-computer.webp" alt="Smart Warehouses">
+                    <span class="news-tag">Technology</span>
+                </div>
+                <div class="news-body">
+                    <span class="news-date">May 20, 2026</span>
+                    <h3>The Future of Smart Warehouses</h3>
+                    <p>How automation and AI are transforming storage and order management at scale.</p>
+                    <a href="404.html">Read Article →</a>
+                </div>
+            </div>
+            <div class="news-card">
+                <div class="news-img-wrap">
+                    <img src="./assets/1.webp" alt="AI in Logistics">
+                    <span class="news-tag">AI</span>
+                </div>
+                <div class="news-body">
+                    <span class="news-date">April 12, 2026</span>
+                    <h3>AI in the Logistics Industry</h3>
+                    <p>Exploring how machine learning is optimising routes, reducing costs and predicting demand.</p>
+                    <a href="404.html">Read Article →</a>
+                </div>
+            </div>
+            <div class="news-card">
+                <div class="news-img-wrap">
+                    <img src="./assets/change1.webp" alt="Supply Chain Trends">
+                    <span class="news-tag">Trends</span>
+                </div>
+                <div class="news-body">
+                    <span class="news-date">March 5, 2026</span>
+                    <h3>Global Supply Chain Trends 2026</h3>
+                    <p>Key shifts shaping international trade, nearshoring, and sustainable logistics this year.</p>
+                    <a href="404.html">Read Article →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CTA ── -->
+    <section class="cta">
+        <div class="cta-inner">
+            <div class="cta-content">
+                <h2>Ready To Optimize Your Supply Chain?</h2>
+                <p>Join hundreds of companies already using Stackly to move smarter and faster.</p>
+                <div class="cta-buttons">
+                    <a href="404.html" class="btn">Request a Demo</a>
+                    <a href="404.html" class="btn btn-outline-white">Talk to Sales</a>
+                </div>
+            </div>
+            <div class="cta-image">
+                <img src="./assets/cta_optimization.webp" alt="Optimize Supply Chain">
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                     <img src="./assets/stackly logo.webp" alt="Stackly Logo">
+                </a>
+                <p class="footer-tagline">Empowering businesses with smart, technology-driven supply chain solutions across the globe.</p>
+                <div class="footer-socials">
+                    <a href="404.html" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                    <a href="404.html" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                    </a>
+                    <a href="404.html" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="404.html" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-col">
+                
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="404.html">Home</a></li>
+                    <li><a href="404.html">About Us</a></li>
+                    <li><a href="404.html">Services</a></li>
+                    <li><a href="404.html">Blog</a></li>
+                    <li><a href="404.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="404.html">Warehouse Management</a></li>
+                    <li><a href="404.html">Transportation</a></li>
+                    <li><a href="404.html">Inventory Tracking</a></li>
+                    <li><a href="404.html">AI Forecasting</a></li>
+                    <li><a href="404.html">Cloud Platform</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Get In Touch</h4>
+                <ul class="footer-contact">
+                    <li><span class="footer-icon">📍</span>123 Logistics Park, Mumbai, India 400001</li>
+                    <li><span class="footer-icon">📞</span>+91 98765 43210</li>
+                    <li><span class="footer-icon">✉️</span>hello@stackly.com</li>
+                    <li><span class="footer-icon">🕐</span>Mon – Fri: 9:00 AM – 6:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Stackly Supply Chain Solutions. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="404.html">Privacy Policy</a>
+                <a href="404.html">Terms of Service</a>
+                <a href="404.html">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+let user = JSON.parse(localStorage.getItem("user"));
+
+if(localStorage.getItem("loggedIn") === "true" && user){
+
+    document.getElementById("userInfo").innerHTML = `
+        <a href="${user.role === 'admin' ? 'admin-dashboard.html' : 'dashboard.html'}"
+           class="dashboard-link">
+           👤 ${user.username} (${user.role})
+        </a>
+    `;
+
+    const navLogin = document.querySelector(".nav-login");
+    if(navLogin) navLogin.style.display = "none";
+}
+</script>
+</body>
+</html>

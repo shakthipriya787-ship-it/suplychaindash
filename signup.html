@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+    <a class="home-btn home-corner" href="index.html">Back to Home</a>
+    <div class="signup-page">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+
+        <div class="signup-card">
+            <div class="signup-brand">
+                <span class="brand-mark">S</span>
+                <div>
+                    <h1>Supply+</h1>
+                    <p>Secure your supply chain with a modern, intuitive account.</p>
+                </div>
+            </div>
+
+            <h2>Create your account</h2>
+            <p class="intro-text">Fast, clean signup for managing inventory, users, and orders.</p>
+
+            <div class="form-grid">
+                <input type="text" id="username" placeholder="Username" maxlength="16" autocomplete="username" oninput="this.value = this.value.replace(/[0-9]/g, '')">
+                <input type="email" id="email" placeholder="Email address" autocomplete="email" oninput="validateEmail()">
+                <span class="error-message" id="emailError">use a valid mail address</span>
+                <select id="role" required>
+                    <option value="">Select role</option>
+                    <option value="user">User</option>
+                    <option value="admin">Admin</option>
+                </select>
+               <div class="password-wrapper">
+                   <input type="password" id="password" placeholder="Password" autocomplete="new-password">
+                   <button type="button" class="password-toggle" onclick="togglePassword('password', this)">
+                       <svg class="eye-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                       <svg class="eye-closed" style="display:none;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path><line x1="1" y1="1" x2="23" y2="23"></line></svg>
+                   </button>
+               </div>
+               <div class="password-wrapper">
+                   <input type="password" id="confirmPassword" placeholder="Confirm password" autocomplete="new-password">
+                   <button type="button" class="password-toggle" onclick="togglePassword('confirmPassword', this)">
+                       <svg class="eye-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                       <svg class="eye-closed" style="display:none;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path><line x1="1" y1="1" x2="23" y2="23"></line></svg>
+                   </button>
+               </div>
+        
+            </div> 
+<br>
+
+            <label class="terms-checkbox">
+                <input type="checkbox" id="terms">
+                <span>I agree to the <a href="#">Terms & Conditions</a></span>
+            </label>
+
+            <button type="button" onclick="signup()">Create Account</button>
+           
+
+            <p class="footer-text">
+                Already have an account? <a href="login.html">Log in</a>
+            </p>
+
+            
+        </div>
+    </div>
+
+    <script src="sigunup.js"></script>
+</body>
+</html>
